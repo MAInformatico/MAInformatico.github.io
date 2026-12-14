@@ -8,8 +8,10 @@ import { defineConfig, fontProviders } from 'astro/config';
 export default defineConfig({
   site: 'https://mainformatico.github.io',
   integrations: [mdx(), sitemap()],
-  build: { format: 'file' },
-  trailingSlash: 'never',
+  build: {
+  format: 'directory',
+  }, 
+trailingSlash: 'always',
   fonts: [
     {
       provider: fontProviders.local(),
